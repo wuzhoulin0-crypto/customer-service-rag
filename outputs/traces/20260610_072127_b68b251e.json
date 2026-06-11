@@ -1,0 +1,39 @@
+{
+  "trace_id": "20260610_072127_b68b251e",
+  "query": "PB300 现在有货吗",
+  "decision": {
+    "intent": "inventory",
+    "route": "tool",
+    "slots": {
+      "product_id": "PB300"
+    },
+    "reason": "库存类问题需要调用库存接口"
+  },
+  "tool_result": {
+    "ok": true,
+    "product_id": "PB300",
+    "stock": 0,
+    "status": "out_of_stock",
+    "warehouse": "深圳仓"
+  },
+  "result": {
+    "query": "PB300 现在有货吗",
+    "intent": "inventory",
+    "route": "tool",
+    "answer": "商品 PB300 当前状态：暂时缺货，库存数量约 0，仓库：深圳仓。",
+    "sources": [
+      {
+        "source": "mock_api",
+        "type": "inventory"
+      }
+    ],
+    "trace_id": "20260610_072127_b68b251e",
+    "tool_result": {
+      "ok": true,
+      "product_id": "PB300",
+      "stock": 0,
+      "status": "out_of_stock",
+      "warehouse": "深圳仓"
+    }
+  }
+}

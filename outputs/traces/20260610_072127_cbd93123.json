@@ -1,0 +1,18 @@
+{
+  "trace_id": "20260610_072127_cbd93123",
+  "query": "充电宝充不进去电怎么办",
+  "decision": {
+    "intent": "troubleshooting",
+    "route": "clarify",
+    "slots": {},
+    "reason": "故障排查缺少商品型号，需要多轮澄清"
+  },
+  "result": {
+    "query": "充电宝充不进去电怎么办",
+    "intent": "troubleshooting",
+    "route": "clarify",
+    "answer": "为了更准确地排查问题，请先补充商品型号，例如 PB100、PB200 或 PB300，并描述指示灯状态和使用的充电线。",
+    "sources": [],
+    "trace_id": "20260610_072127_cbd93123"
+  }
+}

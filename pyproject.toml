@@ -1,0 +1,12 @@
+[project]
+name = "customer-service-rag"
+version = "0.1.0"
+description = "A Python 3.13 compatible RAG customer service QA system for e-commerce scenarios."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Your Name"}]
+license = {text = "MIT"}
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

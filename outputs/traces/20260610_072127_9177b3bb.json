@@ -1,0 +1,453 @@
+{
+  "trace_id": "20260610_072127_9177b3bb",
+  "query": "退货需要满足什么条件",
+  "decision": {
+    "intent": "after_sales",
+    "route": "rag",
+    "slots": {},
+    "reason": "售后政策走知识库检索"
+  },
+  "bm25_results": [
+    {
+      "chunk_id": "policy_after_sales_000",
+      "score": 11.620854853996287,
+      "rank": 1,
+      "retriever": "bm25",
+      "title": "after_sales",
+      "source": "data/policies/after_sales.md",
+      "doc_type": "policy",
+      "product_id": "ALL",
+      "content": "# 售后政策\n\n## 7 天无理由退货\n消费者在签收商品后 7 天内，商品保持完好、配件齐全、不影响二次销售的，可以申请 7 天无理由退货。定制商品、明显使用痕迹商品、缺失配件商品不支持无理由退货。\n\n## 质量问题退换\n签收后 15 天内出现非人为质量问题，可申请换货或维修。申请时需提供订单号、故障描述和必要照片或视频。\n\n## 保修范围\n充电宝类商品默认保修 12 个月，PB200 保修 18 个月。人为损坏、进水、私自拆修、外观严重破损不在保修范围内。\n\n## 运费说明\n质量问题产生的退换货运费由商家承担；非质量问题退货产生的运费由用户承担，具体以平台规则为准。",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb300_plugin",
+      "score": 4.873713988905166,
+      "rank": 2,
+      "retriever": "bm25",
+      "title": "PB300 需要自带线吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB300",
+      "content": "问题：PB300 需要自带线吗？\n答案：PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。\n标签：折叠插头、Type-C、无需线",
+      "extra": {}
+    },
+    {
+      "chunk_id": "sop_troubleshooting_001",
+      "score": 1.989134113505255,
+      "rank": 3,
+      "retriever": "bm25",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "## 指示灯异常\n1. 如果电量灯闪烁，可能表示正在充电或电量不足。\n2. 如果所有指示灯不亮，请先充电 30 分钟后再测试。\n3. 如果伴随鼓包、异味或异常发热，应立即停止使用。",
+      "extra": {}
+    },
+    {
+      "chunk_id": "product_PB300",
+      "score": 1.1934493251815481,
+      "rank": 4,
+      "retriever": "bm25",
+      "title": "VoltGo Capsule 胶囊快充充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB300",
+      "content": "商品名称：VoltGo Capsule 胶囊快充充电宝\n型号：PB300\n品牌：VoltGo\n类目：power_bank\n价格：159元\nproduct_id：PB300\ncapacity：5000mAh\ninput：折叠 Type-C 插头输入 5V/3A, 9V/2A\noutput：Type-C 直插 PD 20W\nfeatures：['自带折叠 Type-C 插头', '无需自带线', '20W 快充', '120g 便携']\nwarranty：12个月",
+      "extra": {}
+    },
+    {
+      "chunk_id": "product_PB200",
+      "score": 1.1759484598264878,
+      "rank": 5,
+      "retriever": "bm25",
+      "title": "VoltGo 20000mAh 高容量充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB200",
+      "content": "商品名称：VoltGo 20000mAh 高容量充电宝\n型号：PB200\n品牌：VoltGo\n类目：power_bank\n价格：199元\nproduct_id：PB200\ncapacity：20000mAh\ninput：USB-C 5V/3A, 9V/2A, 12V/1.5A\noutput：USB-C PD 22.5W, USB-A QC 18W\nfeatures：['大容量', '多设备充电', 'LED 电量显示', '航空可携带但需随身携带']\nwarranty：18个月",
+      "extra": {}
+    },
+    {
+      "chunk_id": "sop_troubleshooting_000",
+      "score": 1.0690507099707087,
+      "rank": 6,
+      "retriever": "bm25",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "# 故障处理 SOP\n\n## 充电宝无法充电\n1. 确认使用的充电线和充电器是否支持 5V/3A 或 PD 协议。\n2. 检查充电接口是否有异物或松动。\n3. 长按电源键 8 秒尝试复位。\n4. 更换另一根线和充电头测试。\n5. 如果指示灯不亮且仍无法充电，建议联系售后。\n\n## 手机无法被充电宝充电\n1. 确认手机接口是否为 Type-C 或是否使用兼容线材。\n2. 检查充电宝剩余电量是否足够。\n3. 尝试短按电源键激活输出。\n4. 如果是 PB300，请确认折叠 Type-C 插头完全插入手机接口。\n\n## 充电速度慢\n1. 确认手机是否支持 PD/QC 快充协议。\n2. 确认数据线是否支持快充。\n3. 低温或高温环境会影响充电速度。\n4. 同时给多个设备充电时，单口功率可能下降。",
+      "extra": {}
+    }
+  ],
+  "vector_results": [
+    {
+      "chunk_id": "policy_after_sales_000",
+      "score": 0.21805488134860082,
+      "rank": 1,
+      "retriever": "tfidf_vector",
+      "title": "after_sales",
+      "source": "data/policies/after_sales.md",
+      "doc_type": "policy",
+      "product_id": "ALL",
+      "content": "# 售后政策\n\n## 7 天无理由退货\n消费者在签收商品后 7 天内，商品保持完好、配件齐全、不影响二次销售的，可以申请 7 天无理由退货。定制商品、明显使用痕迹商品、缺失配件商品不支持无理由退货。\n\n## 质量问题退换\n签收后 15 天内出现非人为质量问题，可申请换货或维修。申请时需提供订单号、故障描述和必要照片或视频。\n\n## 保修范围\n充电宝类商品默认保修 12 个月，PB200 保修 18 个月。人为损坏、进水、私自拆修、外观严重破损不在保修范围内。\n\n## 运费说明\n质量问题产生的退换货运费由商家承担；非质量问题退货产生的运费由用户承担，具体以平台规则为准。",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb300_plugin",
+      "score": 0.11605347968428414,
+      "rank": 2,
+      "retriever": "tfidf_vector",
+      "title": "PB300 需要自带线吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB300",
+      "content": "问题：PB300 需要自带线吗？\n答案：PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。\n标签：折叠插头、Type-C、无需线",
+      "extra": {}
+    },
+    {
+      "chunk_id": "sop_troubleshooting_001",
+      "score": 0.0277355415917731,
+      "rank": 3,
+      "retriever": "tfidf_vector",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "## 指示灯异常\n1. 如果电量灯闪烁，可能表示正在充电或电量不足。\n2. 如果所有指示灯不亮，请先充电 30 分钟后再测试。\n3. 如果伴随鼓包、异味或异常发热，应立即停止使用。",
+      "extra": {}
+    },
+    {
+      "chunk_id": "product_PB200",
+      "score": 0.016765084104552994,
+      "rank": 4,
+      "retriever": "tfidf_vector",
+      "title": "VoltGo 20000mAh 高容量充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB200",
+      "content": "商品名称：VoltGo 20000mAh 高容量充电宝\n型号：PB200\n品牌：VoltGo\n类目：power_bank\n价格：199元\nproduct_id：PB200\ncapacity：20000mAh\ninput：USB-C 5V/3A, 9V/2A, 12V/1.5A\noutput：USB-C PD 22.5W, USB-A QC 18W\nfeatures：['大容量', '多设备充电', 'LED 电量显示', '航空可携带但需随身携带']\nwarranty：18个月",
+      "extra": {}
+    },
+    {
+      "chunk_id": "product_PB300",
+      "score": 0.015964157062294832,
+      "rank": 5,
+      "retriever": "tfidf_vector",
+      "title": "VoltGo Capsule 胶囊快充充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB300",
+      "content": "商品名称：VoltGo Capsule 胶囊快充充电宝\n型号：PB300\n品牌：VoltGo\n类目：power_bank\n价格：159元\nproduct_id：PB300\ncapacity：5000mAh\ninput：折叠 Type-C 插头输入 5V/3A, 9V/2A\noutput：Type-C 直插 PD 20W\nfeatures：['自带折叠 Type-C 插头', '无需自带线', '20W 快充', '120g 便携']\nwarranty：12个月",
+      "extra": {}
+    },
+    {
+      "chunk_id": "sop_troubleshooting_000",
+      "score": 0.011391035349649276,
+      "rank": 6,
+      "retriever": "tfidf_vector",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "# 故障处理 SOP\n\n## 充电宝无法充电\n1. 确认使用的充电线和充电器是否支持 5V/3A 或 PD 协议。\n2. 检查充电接口是否有异物或松动。\n3. 长按电源键 8 秒尝试复位。\n4. 更换另一根线和充电头测试。\n5. 如果指示灯不亮且仍无法充电，建议联系售后。\n\n## 手机无法被充电宝充电\n1. 确认手机接口是否为 Type-C 或是否使用兼容线材。\n2. 检查充电宝剩余电量是否足够。\n3. 尝试短按电源键激活输出。\n4. 如果是 PB300，请确认折叠 Type-C 插头完全插入手机接口。\n\n## 充电速度慢\n1. 确认手机是否支持 PD/QC 快充协议。\n2. 确认数据线是否支持快充。\n3. 低温或高温环境会影响充电速度。\n4. 同时给多个设备充电时，单口功率可能下降。",
+      "extra": {}
+    }
+  ],
+  "fused_results": [
+    {
+      "chunk_id": "policy_after_sales_000",
+      "score": 0.03278688524590164,
+      "rank": 1,
+      "retriever": "rrf",
+      "title": "after_sales",
+      "source": "data/policies/after_sales.md",
+      "doc_type": "policy",
+      "product_id": "ALL",
+      "content": "# 售后政策\n\n## 7 天无理由退货\n消费者在签收商品后 7 天内，商品保持完好、配件齐全、不影响二次销售的，可以申请 7 天无理由退货。定制商品、明显使用痕迹商品、缺失配件商品不支持无理由退货。\n\n## 质量问题退换\n签收后 15 天内出现非人为质量问题，可申请换货或维修。申请时需提供订单号、故障描述和必要照片或视频。\n\n## 保修范围\n充电宝类商品默认保修 12 个月，PB200 保修 18 个月。人为损坏、进水、私自拆修、外观严重破损不在保修范围内。\n\n## 运费说明\n质量问题产生的退换货运费由商家承担；非质量问题退货产生的运费由用户承担，具体以平台规则为准。",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "faq_pb300_plugin",
+      "score": 0.03225806451612903,
+      "rank": 2,
+      "retriever": "rrf",
+      "title": "PB300 需要自带线吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB300",
+      "content": "问题：PB300 需要自带线吗？\n答案：PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。\n标签：折叠插头、Type-C、无需线",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "sop_troubleshooting_001",
+      "score": 0.031746031746031744,
+      "rank": 3,
+      "retriever": "rrf",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "## 指示灯异常\n1. 如果电量灯闪烁，可能表示正在充电或电量不足。\n2. 如果所有指示灯不亮，请先充电 30 分钟后再测试。\n3. 如果伴随鼓包、异味或异常发热，应立即停止使用。",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "product_PB300",
+      "score": 0.031009615384615385,
+      "rank": 4,
+      "retriever": "rrf",
+      "title": "VoltGo Capsule 胶囊快充充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB300",
+      "content": "商品名称：VoltGo Capsule 胶囊快充充电宝\n型号：PB300\n品牌：VoltGo\n类目：power_bank\n价格：159元\nproduct_id：PB300\ncapacity：5000mAh\ninput：折叠 Type-C 插头输入 5V/3A, 9V/2A\noutput：Type-C 直插 PD 20W\nfeatures：['自带折叠 Type-C 插头', '无需自带线', '20W 快充', '120g 便携']\nwarranty：12个月",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "product_PB200",
+      "score": 0.031009615384615385,
+      "rank": 5,
+      "retriever": "rrf",
+      "title": "VoltGo 20000mAh 高容量充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB200",
+      "content": "商品名称：VoltGo 20000mAh 高容量充电宝\n型号：PB200\n品牌：VoltGo\n类目：power_bank\n价格：199元\nproduct_id：PB200\ncapacity：20000mAh\ninput：USB-C 5V/3A, 9V/2A, 12V/1.5A\noutput：USB-C PD 22.5W, USB-A QC 18W\nfeatures：['大容量', '多设备充电', 'LED 电量显示', '航空可携带但需随身携带']\nwarranty：18个月",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "sop_troubleshooting_000",
+      "score": 0.030303030303030304,
+      "rank": 6,
+      "retriever": "rrf",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "# 故障处理 SOP\n\n## 充电宝无法充电\n1. 确认使用的充电线和充电器是否支持 5V/3A 或 PD 协议。\n2. 检查充电接口是否有异物或松动。\n3. 长按电源键 8 秒尝试复位。\n4. 更换另一根线和充电头测试。\n5. 如果指示灯不亮且仍无法充电，建议联系售后。\n\n## 手机无法被充电宝充电\n1. 确认手机接口是否为 Type-C 或是否使用兼容线材。\n2. 检查充电宝剩余电量是否足够。\n3. 尝试短按电源键激活输出。\n4. 如果是 PB300，请确认折叠 Type-C 插头完全插入手机接口。\n\n## 充电速度慢\n1. 确认手机是否支持 PD/QC 快充协议。\n2. 确认数据线是否支持快充。\n3. 低温或高温环境会影响充电速度。\n4. 同时给多个设备充电时，单口功率可能下降。",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    }
+  ],
+  "reranked_contexts": [
+    {
+      "chunk_id": "policy_after_sales_000",
+      "score": 0.3313114754098361,
+      "rank": 1,
+      "retriever": "local_reranker",
+      "title": "after_sales",
+      "source": "data/policies/after_sales.md",
+      "doc_type": "policy",
+      "product_id": "ALL",
+      "content": "# 售后政策\n\n## 7 天无理由退货\n消费者在签收商品后 7 天内，商品保持完好、配件齐全、不影响二次销售的，可以申请 7 天无理由退货。定制商品、明显使用痕迹商品、缺失配件商品不支持无理由退货。\n\n## 质量问题退换\n签收后 15 天内出现非人为质量问题，可申请换货或维修。申请时需提供订单号、故障描述和必要照片或视频。\n\n## 保修范围\n充电宝类商品默认保修 12 个月，PB200 保修 18 个月。人为损坏、进水、私自拆修、外观严重破损不在保修范围内。\n\n## 运费说明\n质量问题产生的退换货运费由商家承担；非质量问题退货产生的运费由用户承担，具体以平台规则为准。",
+      "extra": {
+        "base": {
+          "chunk_id": "policy_after_sales_000",
+          "score": 0.03278688524590164,
+          "rank": 1,
+          "retriever": "rrf",
+          "title": "after_sales",
+          "source": "data/policies/after_sales.md",
+          "doc_type": "policy",
+          "product_id": "ALL",
+          "content": "# 售后政策\n\n## 7 天无理由退货\n消费者在签收商品后 7 天内，商品保持完好、配件齐全、不影响二次销售的，可以申请 7 天无理由退货。定制商品、明显使用痕迹商品、缺失配件商品不支持无理由退货。\n\n## 质量问题退换\n签收后 15 天内出现非人为质量问题，可申请换货或维修。申请时需提供订单号、故障描述和必要照片或视频。\n\n## 保修范围\n充电宝类商品默认保修 12 个月，PB200 保修 18 个月。人为损坏、进水、私自拆修、外观严重破损不在保修范围内。\n\n## 运费说明\n质量问题产生的退换货运费由商家承担；非质量问题退货产生的运费由用户承担，具体以平台规则为准。",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 0.5
+      }
+    },
+    {
+      "chunk_id": "faq_pb300_plugin",
+      "score": 0.08096774193548387,
+      "rank": 2,
+      "retriever": "local_reranker",
+      "title": "PB300 需要自带线吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB300",
+      "content": "问题：PB300 需要自带线吗？\n答案：PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。\n标签：折叠插头、Type-C、无需线",
+      "extra": {
+        "base": {
+          "chunk_id": "faq_pb300_plugin",
+          "score": 0.03225806451612903,
+          "rank": 2,
+          "retriever": "rrf",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/faq.jsonl",
+          "doc_type": "faq",
+          "product_id": "PB300",
+          "content": "问题：PB300 需要自带线吗？\n答案：PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。\n标签：折叠插头、Type-C、无需线",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 0.2
+      }
+    },
+    {
+      "chunk_id": "sop_troubleshooting_001",
+      "score": 0.05063492063492063,
+      "rank": 3,
+      "retriever": "local_reranker",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "## 指示灯异常\n1. 如果电量灯闪烁，可能表示正在充电或电量不足。\n2. 如果所有指示灯不亮，请先充电 30 分钟后再测试。\n3. 如果伴随鼓包、异味或异常发热，应立即停止使用。",
+      "extra": {
+        "base": {
+          "chunk_id": "sop_troubleshooting_001",
+          "score": 0.031746031746031744,
+          "rank": 3,
+          "retriever": "rrf",
+          "title": "troubleshooting",
+          "source": "data/sop/troubleshooting.md",
+          "doc_type": "sop",
+          "product_id": "ALL",
+          "content": "## 指示灯异常\n1. 如果电量灯闪烁，可能表示正在充电或电量不足。\n2. 如果所有指示灯不亮，请先充电 30 分钟后再测试。\n3. 如果伴随鼓包、异味或异常发热，应立即停止使用。",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 0.1
+      }
+    },
+    {
+      "chunk_id": "product_PB300",
+      "score": 0.05015625,
+      "rank": 4,
+      "retriever": "local_reranker",
+      "title": "VoltGo Capsule 胶囊快充充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB300",
+      "content": "商品名称：VoltGo Capsule 胶囊快充充电宝\n型号：PB300\n品牌：VoltGo\n类目：power_bank\n价格：159元\nproduct_id：PB300\ncapacity：5000mAh\ninput：折叠 Type-C 插头输入 5V/3A, 9V/2A\noutput：Type-C 直插 PD 20W\nfeatures：['自带折叠 Type-C 插头', '无需自带线', '20W 快充', '120g 便携']\nwarranty：12个月",
+      "extra": {
+        "base": {
+          "chunk_id": "product_PB300",
+          "score": 0.031009615384615385,
+          "rank": 4,
+          "retriever": "rrf",
+          "title": "VoltGo Capsule 胶囊快充充电宝 商品详情",
+          "source": "data/products.json",
+          "doc_type": "product",
+          "product_id": "PB300",
+          "content": "商品名称：VoltGo Capsule 胶囊快充充电宝\n型号：PB300\n品牌：VoltGo\n类目：power_bank\n价格：159元\nproduct_id：PB300\ncapacity：5000mAh\ninput：折叠 Type-C 插头输入 5V/3A, 9V/2A\noutput：Type-C 直插 PD 20W\nfeatures：['自带折叠 Type-C 插头', '无需自带线', '20W 快充', '120g 便携']\nwarranty：12个月",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 0.1
+      }
+    },
+    {
+      "chunk_id": "product_PB200",
+      "score": 0.05015625,
+      "rank": 5,
+      "retriever": "local_reranker",
+      "title": "VoltGo 20000mAh 高容量充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB200",
+      "content": "商品名称：VoltGo 20000mAh 高容量充电宝\n型号：PB200\n品牌：VoltGo\n类目：power_bank\n价格：199元\nproduct_id：PB200\ncapacity：20000mAh\ninput：USB-C 5V/3A, 9V/2A, 12V/1.5A\noutput：USB-C PD 22.5W, USB-A QC 18W\nfeatures：['大容量', '多设备充电', 'LED 电量显示', '航空可携带但需随身携带']\nwarranty：18个月",
+      "extra": {
+        "base": {
+          "chunk_id": "product_PB200",
+          "score": 0.031009615384615385,
+          "rank": 5,
+          "retriever": "rrf",
+          "title": "VoltGo 20000mAh 高容量充电宝 商品详情",
+          "source": "data/products.json",
+          "doc_type": "product",
+          "product_id": "PB200",
+          "content": "商品名称：VoltGo 20000mAh 高容量充电宝\n型号：PB200\n品牌：VoltGo\n类目：power_bank\n价格：199元\nproduct_id：PB200\ncapacity：20000mAh\ninput：USB-C 5V/3A, 9V/2A, 12V/1.5A\noutput：USB-C PD 22.5W, USB-A QC 18W\nfeatures：['大容量', '多设备充电', 'LED 电量显示', '航空可携带但需随身携带']\nwarranty：18个月",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 0.1
+      }
+    }
+  ],
+  "result": {
+    "query": "退货需要满足什么条件",
+    "intent": "after_sales",
+    "route": "rag",
+    "answer": "根据知识库检索结果：# 售后政策  ## 7 天无理由退货 消费者在签收商品后 7 天内，商品保持完好、配件齐全、不影响二次销售的，可以申请 7 天无理由退货。定制商品、明显使用痕迹商品、缺失配件商品不支持无理由退货。  ## 质量问题退换 签收后 15 天内出现非人为质量问题，可申请换货或维修。申请时需提供订单号、故障描述和必要照片或视频。  ## 保修范围 充电宝类商品默认保修 12 个月，PB200 保修 18 个月。人为损坏、进水、私自拆修、外观严；问题：PB300 需要自带线吗？ 答案：PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。 标签：折叠插头、Type-C、无需线；## 指示灯异常 1. 如果电量灯闪烁，可能表示正在充电或电量不足。 2. 如果所有指示灯不亮，请先充电 30 分钟后再测试。 3. 如果伴随鼓包、异味或异常发热，应立即停止使用。。回答已附引用来源，具体以商品详情页和平台售后规则为准。",
+    "sources": [
+      {
+        "chunk_id": "policy_after_sales_000",
+        "title": "after_sales",
+        "source": "data/policies/after_sales.md",
+        "doc_type": "policy",
+        "product_id": "ALL",
+        "score": 0.3313
+      },
+      {
+        "chunk_id": "faq_pb300_plugin",
+        "title": "PB300 需要自带线吗？",
+        "source": "data/faq.jsonl",
+        "doc_type": "faq",
+        "product_id": "PB300",
+        "score": 0.081
+      },
+      {
+        "chunk_id": "sop_troubleshooting_001",
+        "title": "troubleshooting",
+        "source": "data/sop/troubleshooting.md",
+        "doc_type": "sop",
+        "product_id": "ALL",
+        "score": 0.0506
+      }
+    ],
+    "trace_id": "20260610_072127_9177b3bb",
+    "latency_ms": 0.55
+  }
+}

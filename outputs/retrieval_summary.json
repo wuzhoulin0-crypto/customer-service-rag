@@ -1,0 +1,7 @@
+{
+  "num_queries": 10,
+  "hit@5": 0.7,
+  "mrr": 0.7,
+  "avg_latency_ms": 0.86,
+  "p95_latency_ms": 1.49
+}

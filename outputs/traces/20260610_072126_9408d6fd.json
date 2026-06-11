@@ -1,0 +1,18 @@
+{
+  "trace_id": "20260610_072126_9408d6fd",
+  "query": "今天天气怎么样？",
+  "decision": {
+    "intent": "irrelevant",
+    "route": "reject",
+    "slots": {},
+    "reason": "非客服相关问题"
+  },
+  "result": {
+    "query": "今天天气怎么样？",
+    "intent": "irrelevant",
+    "route": "reject",
+    "answer": "这个问题不属于商品咨询、售后、物流或故障排查范围，建议咨询人工客服或换一种问法。",
+    "sources": [],
+    "trace_id": "20260610_072126_9408d6fd"
+  }
+}

@@ -1,0 +1,617 @@
+{
+  "trace_id": "20260610_072127_11106aca",
+  "query": "充电时发热正常吗",
+  "decision": {
+    "intent": "product_info",
+    "route": "rag",
+    "slots": {},
+    "reason": "商品咨询默认走知识库检索"
+  },
+  "bm25_results": [
+    {
+      "chunk_id": "faq_heat",
+      "score": 14.534016200981409,
+      "rank": 1,
+      "retriever": "bm25",
+      "title": "充电宝充电时发热正常吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "ALL",
+      "content": "问题：充电宝充电时发热正常吗？\n答案：快充过程中轻微发热属于正常现象。如果出现明显烫手、异味、鼓包或无法充电，应立即停止使用并联系售后。\n标签：发热、安全",
+      "extra": {}
+    },
+    {
+      "chunk_id": "sop_troubleshooting_001",
+      "score": 8.239494462375902,
+      "rank": 2,
+      "retriever": "bm25",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "## 指示灯异常\n1. 如果电量灯闪烁，可能表示正在充电或电量不足。\n2. 如果所有指示灯不亮，请先充电 30 分钟后再测试。\n3. 如果伴随鼓包、异味或异常发热，应立即停止使用。",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb100_fastcharge",
+      "score": 4.477417600735816,
+      "rank": 3,
+      "retriever": "bm25",
+      "title": "PB100 支持快充吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 支持快充吗？\n答案：PB100 支持 USB-C PD 20W 快充，也支持 USB-A QC 18W 输出。使用支持 PD 协议的数据线和设备时，可以触发快充。\n标签：快充、PD、20W",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb200_flight",
+      "score": 3.0671327428891724,
+      "rank": 4,
+      "retriever": "bm25",
+      "title": "PB200 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB200",
+      "content": "问题：PB200 可以带上飞机吗？\n答案：PB200 容量为 20000mAh，通常低于 100Wh，建议随身携带，不建议托运。出行前应确认航空公司关于充电宝额定能量的规定。\n标签：飞机、航空、20000mAh",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb100_flight",
+      "score": 2.45449532496259,
+      "rank": 5,
+      "retriever": "bm25",
+      "title": "PB100 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 可以带上飞机吗？\n答案：PB100 容量为 10000mAh，额定能量低于民航常见 100Wh 限制，一般可以随身携带上飞机，但不可托运。具体以航空公司规定为准。\n标签：飞机、航空、携带",
+      "extra": {}
+    },
+    {
+      "chunk_id": "product_EA100",
+      "score": 2.0015843806398985,
+      "rank": 6,
+      "retriever": "bm25",
+      "title": "SoundMini TWS 蓝牙耳机 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "EA100",
+      "content": "商品名称：SoundMini TWS 蓝牙耳机\n型号：EA100\n品牌：SoundMini\n类目：earbuds\n价格：169元\nproduct_id：EA100\nbattery：单次6小时，配合充电盒24小时\nfeatures：['蓝牙5.3', 'ENC 通话降噪', '低延迟游戏模式']\nwarranty：12个月",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb300_plugin",
+      "score": 1.955329668120016,
+      "rank": 7,
+      "retriever": "bm25",
+      "title": "PB300 需要自带线吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB300",
+      "content": "问题：PB300 需要自带线吗？\n答案：PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。\n标签：折叠插头、Type-C、无需线",
+      "extra": {}
+    },
+    {
+      "chunk_id": "sop_troubleshooting_000",
+      "score": 1.9428635043966014,
+      "rank": 8,
+      "retriever": "bm25",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "# 故障处理 SOP\n\n## 充电宝无法充电\n1. 确认使用的充电线和充电器是否支持 5V/3A 或 PD 协议。\n2. 检查充电接口是否有异物或松动。\n3. 长按电源键 8 秒尝试复位。\n4. 更换另一根线和充电头测试。\n5. 如果指示灯不亮且仍无法充电，建议联系售后。\n\n## 手机无法被充电宝充电\n1. 确认手机接口是否为 Type-C 或是否使用兼容线材。\n2. 检查充电宝剩余电量是否足够。\n3. 尝试短按电源键激活输出。\n4. 如果是 PB300，请确认折叠 Type-C 插头完全插入手机接口。\n\n## 充电速度慢\n1. 确认手机是否支持 PD/QC 快充协议。\n2. 确认数据线是否支持快充。\n3. 低温或高温环境会影响充电速度。\n4. 同时给多个设备充电时，单口功率可能下降。",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_ea100_latency",
+      "score": 1.207509061257707,
+      "rank": 9,
+      "retriever": "bm25",
+      "title": "EA100 玩游戏延迟高吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "EA100",
+      "content": "问题：EA100 玩游戏延迟高吗？\n答案：EA100 支持低延迟游戏模式，开启后可降低音画延迟。不同手机系统和游戏环境下体验会有差异。\n标签：蓝牙耳机、游戏、延迟",
+      "extra": {}
+    },
+    {
+      "chunk_id": "policy_after_sales_000",
+      "score": 0.9069158340263379,
+      "rank": 10,
+      "retriever": "bm25",
+      "title": "after_sales",
+      "source": "data/policies/after_sales.md",
+      "doc_type": "policy",
+      "product_id": "ALL",
+      "content": "# 售后政策\n\n## 7 天无理由退货\n消费者在签收商品后 7 天内，商品保持完好、配件齐全、不影响二次销售的，可以申请 7 天无理由退货。定制商品、明显使用痕迹商品、缺失配件商品不支持无理由退货。\n\n## 质量问题退换\n签收后 15 天内出现非人为质量问题，可申请换货或维修。申请时需提供订单号、故障描述和必要照片或视频。\n\n## 保修范围\n充电宝类商品默认保修 12 个月，PB200 保修 18 个月。人为损坏、进水、私自拆修、外观严重破损不在保修范围内。\n\n## 运费说明\n质量问题产生的退换货运费由商家承担；非质量问题退货产生的运费由用户承担，具体以平台规则为准。",
+      "extra": {}
+    }
+  ],
+  "vector_results": [
+    {
+      "chunk_id": "faq_heat",
+      "score": 0.7398490102596113,
+      "rank": 1,
+      "retriever": "tfidf_vector",
+      "title": "充电宝充电时发热正常吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "ALL",
+      "content": "问题：充电宝充电时发热正常吗？\n答案：快充过程中轻微发热属于正常现象。如果出现明显烫手、异味、鼓包或无法充电，应立即停止使用并联系售后。\n标签：发热、安全",
+      "extra": {}
+    },
+    {
+      "chunk_id": "sop_troubleshooting_001",
+      "score": 0.264017293883711,
+      "rank": 2,
+      "retriever": "tfidf_vector",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "## 指示灯异常\n1. 如果电量灯闪烁，可能表示正在充电或电量不足。\n2. 如果所有指示灯不亮，请先充电 30 分钟后再测试。\n3. 如果伴随鼓包、异味或异常发热，应立即停止使用。",
+      "extra": {}
+    },
+    {
+      "chunk_id": "sop_troubleshooting_000",
+      "score": 0.15919131781147336,
+      "rank": 3,
+      "retriever": "tfidf_vector",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "# 故障处理 SOP\n\n## 充电宝无法充电\n1. 确认使用的充电线和充电器是否支持 5V/3A 或 PD 协议。\n2. 检查充电接口是否有异物或松动。\n3. 长按电源键 8 秒尝试复位。\n4. 更换另一根线和充电头测试。\n5. 如果指示灯不亮且仍无法充电，建议联系售后。\n\n## 手机无法被充电宝充电\n1. 确认手机接口是否为 Type-C 或是否使用兼容线材。\n2. 检查充电宝剩余电量是否足够。\n3. 尝试短按电源键激活输出。\n4. 如果是 PB300，请确认折叠 Type-C 插头完全插入手机接口。\n\n## 充电速度慢\n1. 确认手机是否支持 PD/QC 快充协议。\n2. 确认数据线是否支持快充。\n3. 低温或高温环境会影响充电速度。\n4. 同时给多个设备充电时，单口功率可能下降。",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb100_fastcharge",
+      "score": 0.15490261201281263,
+      "rank": 4,
+      "retriever": "tfidf_vector",
+      "title": "PB100 支持快充吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 支持快充吗？\n答案：PB100 支持 USB-C PD 20W 快充，也支持 USB-A QC 18W 输出。使用支持 PD 协议的数据线和设备时，可以触发快充。\n标签：快充、PD、20W",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb200_flight",
+      "score": 0.09857662959353096,
+      "rank": 5,
+      "retriever": "tfidf_vector",
+      "title": "PB200 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB200",
+      "content": "问题：PB200 可以带上飞机吗？\n答案：PB200 容量为 20000mAh，通常低于 100Wh，建议随身携带，不建议托运。出行前应确认航空公司关于充电宝额定能量的规定。\n标签：飞机、航空、20000mAh",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb300_plugin",
+      "score": 0.07946538379022858,
+      "rank": 6,
+      "retriever": "tfidf_vector",
+      "title": "PB300 需要自带线吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB300",
+      "content": "问题：PB300 需要自带线吗？\n答案：PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。\n标签：折叠插头、Type-C、无需线",
+      "extra": {}
+    },
+    {
+      "chunk_id": "product_PB100",
+      "score": 0.07503254830152732,
+      "rank": 7,
+      "retriever": "tfidf_vector",
+      "title": "VoltGo 10000mAh 迷你充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB100",
+      "content": "商品名称：VoltGo 10000mAh 迷你充电宝\n型号：PB100\n品牌：VoltGo\n类目：power_bank\n价格：129元\nproduct_id：PB100\ncapacity：10000mAh\ninput：USB-C 5V/3A, 9V/2A\noutput：USB-C PD 20W, USB-A QC 18W\nfeatures：['20W PD 快充', 'Type-C 双向充电', '120g 轻量设计', '航空可携带']\nwarranty：12个月",
+      "extra": {}
+    },
+    {
+      "chunk_id": "product_PB200",
+      "score": 0.07246848063226487,
+      "rank": 8,
+      "retriever": "tfidf_vector",
+      "title": "VoltGo 20000mAh 高容量充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB200",
+      "content": "商品名称：VoltGo 20000mAh 高容量充电宝\n型号：PB200\n品牌：VoltGo\n类目：power_bank\n价格：199元\nproduct_id：PB200\ncapacity：20000mAh\ninput：USB-C 5V/3A, 9V/2A, 12V/1.5A\noutput：USB-C PD 22.5W, USB-A QC 18W\nfeatures：['大容量', '多设备充电', 'LED 电量显示', '航空可携带但需随身携带']\nwarranty：18个月",
+      "extra": {}
+    },
+    {
+      "chunk_id": "product_EA100",
+      "score": 0.06755634471686299,
+      "rank": 9,
+      "retriever": "tfidf_vector",
+      "title": "SoundMini TWS 蓝牙耳机 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "EA100",
+      "content": "商品名称：SoundMini TWS 蓝牙耳机\n型号：EA100\n品牌：SoundMini\n类目：earbuds\n价格：169元\nproduct_id：EA100\nbattery：单次6小时，配合充电盒24小时\nfeatures：['蓝牙5.3', 'ENC 通话降噪', '低延迟游戏模式']\nwarranty：12个月",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb100_flight",
+      "score": 0.0662226115767487,
+      "rank": 10,
+      "retriever": "tfidf_vector",
+      "title": "PB100 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 可以带上飞机吗？\n答案：PB100 容量为 10000mAh，额定能量低于民航常见 100Wh 限制，一般可以随身携带上飞机，但不可托运。具体以航空公司规定为准。\n标签：飞机、航空、携带",
+      "extra": {}
+    }
+  ],
+  "fused_results": [
+    {
+      "chunk_id": "faq_heat",
+      "score": 0.03278688524590164,
+      "rank": 1,
+      "retriever": "rrf",
+      "title": "充电宝充电时发热正常吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "ALL",
+      "content": "问题：充电宝充电时发热正常吗？\n答案：快充过程中轻微发热属于正常现象。如果出现明显烫手、异味、鼓包或无法充电，应立即停止使用并联系售后。\n标签：发热、安全",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "sop_troubleshooting_001",
+      "score": 0.03225806451612903,
+      "rank": 2,
+      "retriever": "rrf",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "## 指示灯异常\n1. 如果电量灯闪烁，可能表示正在充电或电量不足。\n2. 如果所有指示灯不亮，请先充电 30 分钟后再测试。\n3. 如果伴随鼓包、异味或异常发热，应立即停止使用。",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "faq_pb100_fastcharge",
+      "score": 0.03149801587301587,
+      "rank": 3,
+      "retriever": "rrf",
+      "title": "PB100 支持快充吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 支持快充吗？\n答案：PB100 支持 USB-C PD 20W 快充，也支持 USB-A QC 18W 输出。使用支持 PD 协议的数据线和设备时，可以触发快充。\n标签：快充、PD、20W",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "faq_pb200_flight",
+      "score": 0.031009615384615385,
+      "rank": 4,
+      "retriever": "rrf",
+      "title": "PB200 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB200",
+      "content": "问题：PB200 可以带上飞机吗？\n答案：PB200 容量为 20000mAh，通常低于 100Wh，建议随身携带，不建议托运。出行前应确认航空公司关于充电宝额定能量的规定。\n标签：飞机、航空、20000mAh",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "sop_troubleshooting_000",
+      "score": 0.03057889822595705,
+      "rank": 5,
+      "retriever": "rrf",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "# 故障处理 SOP\n\n## 充电宝无法充电\n1. 确认使用的充电线和充电器是否支持 5V/3A 或 PD 协议。\n2. 检查充电接口是否有异物或松动。\n3. 长按电源键 8 秒尝试复位。\n4. 更换另一根线和充电头测试。\n5. 如果指示灯不亮且仍无法充电，建议联系售后。\n\n## 手机无法被充电宝充电\n1. 确认手机接口是否为 Type-C 或是否使用兼容线材。\n2. 检查充电宝剩余电量是否足够。\n3. 尝试短按电源键激活输出。\n4. 如果是 PB300，请确认折叠 Type-C 插头完全插入手机接口。\n\n## 充电速度慢\n1. 确认手机是否支持 PD/QC 快充协议。\n2. 确认数据线是否支持快充。\n3. 低温或高温环境会影响充电速度。\n4. 同时给多个设备充电时，单口功率可能下降。",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "faq_pb300_plugin",
+      "score": 0.03007688828584351,
+      "rank": 6,
+      "retriever": "rrf",
+      "title": "PB300 需要自带线吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB300",
+      "content": "问题：PB300 需要自带线吗？\n答案：PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。\n标签：折叠插头、Type-C、无需线",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "faq_pb100_flight",
+      "score": 0.02967032967032967,
+      "rank": 7,
+      "retriever": "rrf",
+      "title": "PB100 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 可以带上飞机吗？\n答案：PB100 容量为 10000mAh，额定能量低于民航常见 100Wh 限制，一般可以随身携带上飞机，但不可托运。具体以航空公司规定为准。\n标签：飞机、航空、携带",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "product_EA100",
+      "score": 0.02964426877470356,
+      "rank": 8,
+      "retriever": "rrf",
+      "title": "SoundMini TWS 蓝牙耳机 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "EA100",
+      "content": "商品名称：SoundMini TWS 蓝牙耳机\n型号：EA100\n品牌：SoundMini\n类目：earbuds\n价格：169元\nproduct_id：EA100\nbattery：单次6小时，配合充电盒24小时\nfeatures：['蓝牙5.3', 'ENC 通话降噪', '低延迟游戏模式']\nwarranty：12个月",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "product_PB100",
+      "score": 0.02900988017658188,
+      "rank": 9,
+      "retriever": "rrf",
+      "title": "VoltGo 10000mAh 迷你充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB100",
+      "content": "商品名称：VoltGo 10000mAh 迷你充电宝\n型号：PB100\n品牌：VoltGo\n类目：power_bank\n价格：129元\nproduct_id：PB100\ncapacity：10000mAh\ninput：USB-C 5V/3A, 9V/2A\noutput：USB-C PD 20W, USB-A QC 18W\nfeatures：['20W PD 快充', 'Type-C 双向充电', '120g 轻量设计', '航空可携带']\nwarranty：12个月",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "product_PB200",
+      "score": 0.028594771241830064,
+      "rank": 10,
+      "retriever": "rrf",
+      "title": "VoltGo 20000mAh 高容量充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB200",
+      "content": "商品名称：VoltGo 20000mAh 高容量充电宝\n型号：PB200\n品牌：VoltGo\n类目：power_bank\n价格：199元\nproduct_id：PB200\ncapacity：20000mAh\ninput：USB-C 5V/3A, 9V/2A, 12V/1.5A\noutput：USB-C PD 22.5W, USB-A QC 18W\nfeatures：['大容量', '多设备充电', 'LED 电量显示', '航空可携带但需随身携带']\nwarranty：18个月",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    }
+  ],
+  "reranked_contexts": [
+    {
+      "chunk_id": "faq_heat",
+      "score": 0.32131147540983607,
+      "rank": 1,
+      "retriever": "local_reranker",
+      "title": "充电宝充电时发热正常吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "ALL",
+      "content": "问题：充电宝充电时发热正常吗？\n答案：快充过程中轻微发热属于正常现象。如果出现明显烫手、异味、鼓包或无法充电，应立即停止使用并联系售后。\n标签：发热、安全",
+      "extra": {
+        "base": {
+          "chunk_id": "faq_heat",
+          "score": 0.03278688524590164,
+          "rank": 1,
+          "retriever": "rrf",
+          "title": "充电宝充电时发热正常吗？",
+          "source": "data/faq.jsonl",
+          "doc_type": "faq",
+          "product_id": "ALL",
+          "content": "问题：充电宝充电时发热正常吗？\n答案：快充过程中轻微发热属于正常现象。如果出现明显烫手、异味、鼓包或无法充电，应立即停止使用并联系售后。\n标签：发热、安全",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 1.0
+      }
+    },
+    {
+      "chunk_id": "sop_troubleshooting_001",
+      "score": 0.24596774193548385,
+      "rank": 2,
+      "retriever": "local_reranker",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "## 指示灯异常\n1. 如果电量灯闪烁，可能表示正在充电或电量不足。\n2. 如果所有指示灯不亮，请先充电 30 分钟后再测试。\n3. 如果伴随鼓包、异味或异常发热，应立即停止使用。",
+      "extra": {
+        "base": {
+          "chunk_id": "sop_troubleshooting_001",
+          "score": 0.03225806451612903,
+          "rank": 2,
+          "retriever": "rrf",
+          "title": "troubleshooting",
+          "source": "data/sop/troubleshooting.md",
+          "doc_type": "sop",
+          "product_id": "ALL",
+          "content": "## 指示灯异常\n1. 如果电量灯闪烁，可能表示正在充电或电量不足。\n2. 如果所有指示灯不亮，请先充电 30 分钟后再测试。\n3. 如果伴随鼓包、异味或异常发热，应立即停止使用。",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 0.75
+      }
+    },
+    {
+      "chunk_id": "faq_pb100_fastcharge",
+      "score": 0.1704737103174603,
+      "rank": 3,
+      "retriever": "local_reranker",
+      "title": "PB100 支持快充吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 支持快充吗？\n答案：PB100 支持 USB-C PD 20W 快充，也支持 USB-A QC 18W 输出。使用支持 PD 协议的数据线和设备时，可以触发快充。\n标签：快充、PD、20W",
+      "extra": {
+        "base": {
+          "chunk_id": "faq_pb100_fastcharge",
+          "score": 0.03149801587301587,
+          "rank": 3,
+          "retriever": "rrf",
+          "title": "PB100 支持快充吗？",
+          "source": "data/faq.jsonl",
+          "doc_type": "faq",
+          "product_id": "PB100",
+          "content": "问题：PB100 支持快充吗？\n答案：PB100 支持 USB-C PD 20W 快充，也支持 USB-A QC 18W 输出。使用支持 PD 协议的数据线和设备时，可以触发快充。\n标签：快充、PD、20W",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 0.5
+      }
+    },
+    {
+      "chunk_id": "faq_pb200_flight",
+      "score": 0.17015625,
+      "rank": 4,
+      "retriever": "local_reranker",
+      "title": "PB200 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB200",
+      "content": "问题：PB200 可以带上飞机吗？\n答案：PB200 容量为 20000mAh，通常低于 100Wh，建议随身携带，不建议托运。出行前应确认航空公司关于充电宝额定能量的规定。\n标签：飞机、航空、20000mAh",
+      "extra": {
+        "base": {
+          "chunk_id": "faq_pb200_flight",
+          "score": 0.031009615384615385,
+          "rank": 4,
+          "retriever": "rrf",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/faq.jsonl",
+          "doc_type": "faq",
+          "product_id": "PB200",
+          "content": "问题：PB200 可以带上飞机吗？\n答案：PB200 容量为 20000mAh，通常低于 100Wh，建议随身携带，不建议托运。出行前应确认航空公司关于充电宝额定能量的规定。\n标签：飞机、航空、20000mAh",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 0.5
+      }
+    },
+    {
+      "chunk_id": "sop_troubleshooting_000",
+      "score": 0.13237628384687206,
+      "rank": 5,
+      "retriever": "local_reranker",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "# 故障处理 SOP\n\n## 充电宝无法充电\n1. 确认使用的充电线和充电器是否支持 5V/3A 或 PD 协议。\n2. 检查充电接口是否有异物或松动。\n3. 长按电源键 8 秒尝试复位。\n4. 更换另一根线和充电头测试。\n5. 如果指示灯不亮且仍无法充电，建议联系售后。\n\n## 手机无法被充电宝充电\n1. 确认手机接口是否为 Type-C 或是否使用兼容线材。\n2. 检查充电宝剩余电量是否足够。\n3. 尝试短按电源键激活输出。\n4. 如果是 PB300，请确认折叠 Type-C 插头完全插入手机接口。\n\n## 充电速度慢\n1. 确认手机是否支持 PD/QC 快充协议。\n2. 确认数据线是否支持快充。\n3. 低温或高温环境会影响充电速度。\n4. 同时给多个设备充电时，单口功率可能下降。",
+      "extra": {
+        "base": {
+          "chunk_id": "sop_troubleshooting_000",
+          "score": 0.03057889822595705,
+          "rank": 5,
+          "retriever": "rrf",
+          "title": "troubleshooting",
+          "source": "data/sop/troubleshooting.md",
+          "doc_type": "sop",
+          "product_id": "ALL",
+          "content": "# 故障处理 SOP\n\n## 充电宝无法充电\n1. 确认使用的充电线和充电器是否支持 5V/3A 或 PD 协议。\n2. 检查充电接口是否有异物或松动。\n3. 长按电源键 8 秒尝试复位。\n4. 更换另一根线和充电头测试。\n5. 如果指示灯不亮且仍无法充电，建议联系售后。\n\n## 手机无法被充电宝充电\n1. 确认手机接口是否为 Type-C 或是否使用兼容线材。\n2. 检查充电宝剩余电量是否足够。\n3. 尝试短按电源键激活输出。\n4. 如果是 PB300，请确认折叠 Type-C 插头完全插入手机接口。\n\n## 充电速度慢\n1. 确认手机是否支持 PD/QC 快充协议。\n2. 确认数据线是否支持快充。\n3. 低温或高温环境会影响充电速度。\n4. 同时给多个设备充电时，单口功率可能下降。",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 0.375
+      }
+    }
+  ],
+  "result": {
+    "query": "充电时发热正常吗",
+    "intent": "product_info",
+    "route": "rag",
+    "answer": "根据知识库检索结果：问题：充电宝充电时发热正常吗？ 答案：快充过程中轻微发热属于正常现象。如果出现明显烫手、异味、鼓包或无法充电，应立即停止使用并联系售后。 标签：发热、安全；## 指示灯异常 1. 如果电量灯闪烁，可能表示正在充电或电量不足。 2. 如果所有指示灯不亮，请先充电 30 分钟后再测试。 3. 如果伴随鼓包、异味或异常发热，应立即停止使用。；问题：PB100 支持快充吗？ 答案：PB100 支持 USB-C PD 20W 快充，也支持 USB-A QC 18W 输出。使用支持 PD 协议的数据线和设备时，可以触发快充。 标签：快充、PD、20W。回答已附引用来源，具体以商品详情页和平台售后规则为准。",
+    "sources": [
+      {
+        "chunk_id": "faq_heat",
+        "title": "充电宝充电时发热正常吗？",
+        "source": "data/faq.jsonl",
+        "doc_type": "faq",
+        "product_id": "ALL",
+        "score": 0.3213
+      },
+      {
+        "chunk_id": "sop_troubleshooting_001",
+        "title": "troubleshooting",
+        "source": "data/sop/troubleshooting.md",
+        "doc_type": "sop",
+        "product_id": "ALL",
+        "score": 0.246
+      },
+      {
+        "chunk_id": "faq_pb100_fastcharge",
+        "title": "PB100 支持快充吗？",
+        "source": "data/faq.jsonl",
+        "doc_type": "faq",
+        "product_id": "PB100",
+        "score": 0.1705
+      }
+    ],
+    "trace_id": "20260610_072127_11106aca",
+    "latency_ms": 0.68
+  }
+}

@@ -1,0 +1,6 @@
+{"id": "faq_pb100_fastcharge", "product_id": "PB100", "question": "PB100 支持快充吗？", "answer": "PB100 支持 USB-C PD 20W 快充，也支持 USB-A QC 18W 输出。使用支持 PD 协议的数据线和设备时，可以触发快充。", "tags": ["快充", "PD", "20W"]}
+{"id": "faq_pb100_flight", "product_id": "PB100", "question": "PB100 可以带上飞机吗？", "answer": "PB100 容量为 10000mAh，额定能量低于民航常见 100Wh 限制，一般可以随身携带上飞机，但不可托运。具体以航空公司规定为准。", "tags": ["飞机", "航空", "携带"]}
+{"id": "faq_pb200_flight", "product_id": "PB200", "question": "PB200 可以带上飞机吗？", "answer": "PB200 容量为 20000mAh，通常低于 100Wh，建议随身携带，不建议托运。出行前应确认航空公司关于充电宝额定能量的规定。", "tags": ["飞机", "航空", "20000mAh"]}
+{"id": "faq_pb300_plugin", "product_id": "PB300", "question": "PB300 需要自带线吗？", "answer": "PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。", "tags": ["折叠插头", "Type-C", "无需线"]}
+{"id": "faq_heat", "product_id": "ALL", "question": "充电宝充电时发热正常吗？", "answer": "快充过程中轻微发热属于正常现象。如果出现明显烫手、异味、鼓包或无法充电，应立即停止使用并联系售后。", "tags": ["发热", "安全"]}
+{"id": "faq_ea100_latency", "product_id": "EA100", "question": "EA100 玩游戏延迟高吗？", "answer": "EA100 支持低延迟游戏模式，开启后可降低音画延迟。不同手机系统和游戏环境下体验会有差异。", "tags": ["蓝牙耳机", "游戏", "延迟"]}

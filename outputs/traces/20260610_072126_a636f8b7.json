@@ -1,0 +1,41 @@
+{
+  "trace_id": "20260610_072126_a636f8b7",
+  "query": "订单 OD100001 到哪里了？",
+  "decision": {
+    "intent": "logistics",
+    "route": "tool",
+    "slots": {
+      "order_id": "OD100001"
+    },
+    "reason": "物流/订单类问题需要调用业务接口"
+  },
+  "tool_result": {
+    "ok": true,
+    "order_id": "OD100001",
+    "status": "shipped",
+    "carrier": "顺丰",
+    "tracking_no": "SF123456789",
+    "latest": "已到达上海浦东转运中心，预计明日派送"
+  },
+  "result": {
+    "query": "订单 OD100001 到哪里了？",
+    "intent": "logistics",
+    "route": "tool",
+    "answer": "订单 OD100001 当前状态：已到达上海浦东转运中心，预计明日派送。承运商：顺丰，运单号：SF123456789。",
+    "sources": [
+      {
+        "source": "mock_api",
+        "type": "logistics"
+      }
+    ],
+    "trace_id": "20260610_072126_a636f8b7",
+    "tool_result": {
+      "ok": true,
+      "order_id": "OD100001",
+      "status": "shipped",
+      "carrier": "顺丰",
+      "tracking_no": "SF123456789",
+      "latest": "已到达上海浦东转运中心，预计明日派送"
+    }
+  }
+}

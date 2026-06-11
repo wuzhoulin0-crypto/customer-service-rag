@@ -1,0 +1,22 @@
+{
+  "PB100": {
+    "stock": 35,
+    "status": "in_stock",
+    "warehouse": "上海仓"
+  },
+  "PB200": {
+    "stock": 12,
+    "status": "low_stock",
+    "warehouse": "广州仓"
+  },
+  "PB300": {
+    "stock": 0,
+    "status": "out_of_stock",
+    "warehouse": "深圳仓"
+  },
+  "EA100": {
+    "stock": 55,
+    "status": "in_stock",
+    "warehouse": "上海仓"
+  }
+}

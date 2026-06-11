@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Model / large artifacts
+models/
+*.pt
+*.bin
+*.safetensors
+*.onnx
+
+# Generated indexes
+indexes/*.index
+indexes/*.faiss
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# local runtime
+*.pyc

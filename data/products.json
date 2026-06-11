@@ -1,0 +1,71 @@
+[
+  {
+    "product_id": "PB100",
+    "name": "VoltGo 10000mAh 迷你充电宝",
+    "category": "power_bank",
+    "brand": "VoltGo",
+    "price": 129,
+    "model": "PB100",
+    "capacity": "10000mAh",
+    "input": "USB-C 5V/3A, 9V/2A",
+    "output": "USB-C PD 20W, USB-A QC 18W",
+    "features": [
+      "20W PD 快充",
+      "Type-C 双向充电",
+      "120g 轻量设计",
+      "航空可携带"
+    ],
+    "warranty": "12个月"
+  },
+  {
+    "product_id": "PB200",
+    "name": "VoltGo 20000mAh 高容量充电宝",
+    "category": "power_bank",
+    "brand": "VoltGo",
+    "price": 199,
+    "model": "PB200",
+    "capacity": "20000mAh",
+    "input": "USB-C 5V/3A, 9V/2A, 12V/1.5A",
+    "output": "USB-C PD 22.5W, USB-A QC 18W",
+    "features": [
+      "大容量",
+      "多设备充电",
+      "LED 电量显示",
+      "航空可携带但需随身携带"
+    ],
+    "warranty": "18个月"
+  },
+  {
+    "product_id": "PB300",
+    "name": "VoltGo Capsule 胶囊快充充电宝",
+    "category": "power_bank",
+    "brand": "VoltGo",
+    "price": 159,
+    "model": "PB300",
+    "capacity": "5000mAh",
+    "input": "折叠 Type-C 插头输入 5V/3A, 9V/2A",
+    "output": "Type-C 直插 PD 20W",
+    "features": [
+      "自带折叠 Type-C 插头",
+      "无需自带线",
+      "20W 快充",
+      "120g 便携"
+    ],
+    "warranty": "12个月"
+  },
+  {
+    "product_id": "EA100",
+    "name": "SoundMini TWS 蓝牙耳机",
+    "category": "earbuds",
+    "brand": "SoundMini",
+    "price": 169,
+    "model": "EA100",
+    "battery": "单次6小时，配合充电盒24小时",
+    "features": [
+      "蓝牙5.3",
+      "ENC 通话降噪",
+      "低延迟游戏模式"
+    ],
+    "warranty": "12个月"
+  }
+]

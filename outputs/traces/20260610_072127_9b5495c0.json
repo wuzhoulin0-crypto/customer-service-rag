@@ -1,0 +1,619 @@
+{
+  "trace_id": "20260610_072127_9b5495c0",
+  "query": "PB200 可以带上飞机吗",
+  "decision": {
+    "intent": "product_info",
+    "route": "rag",
+    "slots": {
+      "product_id": "PB200"
+    },
+    "reason": "商品咨询默认走知识库检索"
+  },
+  "bm25_results": [
+    {
+      "chunk_id": "faq_pb200_flight",
+      "score": 14.684154266641576,
+      "rank": 1,
+      "retriever": "bm25",
+      "title": "PB200 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB200",
+      "content": "问题：PB200 可以带上飞机吗？\n答案：PB200 容量为 20000mAh，通常低于 100Wh，建议随身携带，不建议托运。出行前应确认航空公司关于充电宝额定能量的规定。\n标签：飞机、航空、20000mAh",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb100_flight",
+      "score": 13.173761273681698,
+      "rank": 2,
+      "retriever": "bm25",
+      "title": "PB100 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 可以带上飞机吗？\n答案：PB100 容量为 10000mAh，额定能量低于民航常见 100Wh 限制，一般可以随身携带上飞机，但不可托运。具体以航空公司规定为准。\n标签：飞机、航空、携带",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb300_plugin",
+      "score": 3.994988211389484,
+      "rank": 3,
+      "retriever": "bm25",
+      "title": "PB300 需要自带线吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB300",
+      "content": "问题：PB300 需要自带线吗？\n答案：PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。\n标签：折叠插头、Type-C、无需线",
+      "extra": {}
+    },
+    {
+      "chunk_id": "product_PB200",
+      "score": 3.7782092629864517,
+      "rank": 4,
+      "retriever": "bm25",
+      "title": "VoltGo 20000mAh 高容量充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB200",
+      "content": "商品名称：VoltGo 20000mAh 高容量充电宝\n型号：PB200\n品牌：VoltGo\n类目：power_bank\n价格：199元\nproduct_id：PB200\ncapacity：20000mAh\ninput：USB-C 5V/3A, 9V/2A, 12V/1.5A\noutput：USB-C PD 22.5W, USB-A QC 18W\nfeatures：['大容量', '多设备充电', 'LED 电量显示', '航空可携带但需随身携带']\nwarranty：18个月",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb100_fastcharge",
+      "score": 2.981374170422529,
+      "rank": 5,
+      "retriever": "bm25",
+      "title": "PB100 支持快充吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 支持快充吗？\n答案：PB100 支持 USB-C PD 20W 快充，也支持 USB-A QC 18W 输出。使用支持 PD 协议的数据线和设备时，可以触发快充。\n标签：快充、PD、20W",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_ea100_latency",
+      "score": 2.7453809395557993,
+      "rank": 6,
+      "retriever": "bm25",
+      "title": "EA100 玩游戏延迟高吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "EA100",
+      "content": "问题：EA100 玩游戏延迟高吗？\n答案：EA100 支持低延迟游戏模式，开启后可降低音画延迟。不同手机系统和游戏环境下体验会有差异。\n标签：蓝牙耳机、游戏、延迟",
+      "extra": {}
+    },
+    {
+      "chunk_id": "policy_after_sales_000",
+      "score": 2.3347066045907496,
+      "rank": 7,
+      "retriever": "bm25",
+      "title": "after_sales",
+      "source": "data/policies/after_sales.md",
+      "doc_type": "policy",
+      "product_id": "ALL",
+      "content": "# 售后政策\n\n## 7 天无理由退货\n消费者在签收商品后 7 天内，商品保持完好、配件齐全、不影响二次销售的，可以申请 7 天无理由退货。定制商品、明显使用痕迹商品、缺失配件商品不支持无理由退货。\n\n## 质量问题退换\n签收后 15 天内出现非人为质量问题，可申请换货或维修。申请时需提供订单号、故障描述和必要照片或视频。\n\n## 保修范围\n充电宝类商品默认保修 12 个月，PB200 保修 18 个月。人为损坏、进水、私自拆修、外观严重破损不在保修范围内。\n\n## 运费说明\n质量问题产生的退换货运费由商家承担；非质量问题退货产生的运费由用户承担，具体以平台规则为准。",
+      "extra": {}
+    },
+    {
+      "chunk_id": "sop_troubleshooting_000",
+      "score": 1.270117671399111,
+      "rank": 8,
+      "retriever": "bm25",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "# 故障处理 SOP\n\n## 充电宝无法充电\n1. 确认使用的充电线和充电器是否支持 5V/3A 或 PD 协议。\n2. 检查充电接口是否有异物或松动。\n3. 长按电源键 8 秒尝试复位。\n4. 更换另一根线和充电头测试。\n5. 如果指示灯不亮且仍无法充电，建议联系售后。\n\n## 手机无法被充电宝充电\n1. 确认手机接口是否为 Type-C 或是否使用兼容线材。\n2. 检查充电宝剩余电量是否足够。\n3. 尝试短按电源键激活输出。\n4. 如果是 PB300，请确认折叠 Type-C 插头完全插入手机接口。\n\n## 充电速度慢\n1. 确认手机是否支持 PD/QC 快充协议。\n2. 确认数据线是否支持快充。\n3. 低温或高温环境会影响充电速度。\n4. 同时给多个设备充电时，单口功率可能下降。",
+      "extra": {}
+    },
+    {
+      "chunk_id": "product_EA100",
+      "score": 1.194208917519625,
+      "rank": 9,
+      "retriever": "bm25",
+      "title": "SoundMini TWS 蓝牙耳机 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "EA100",
+      "content": "商品名称：SoundMini TWS 蓝牙耳机\n型号：EA100\n品牌：SoundMini\n类目：earbuds\n价格：169元\nproduct_id：EA100\nbattery：单次6小时，配合充电盒24小时\nfeatures：['蓝牙5.3', 'ENC 通话降噪', '低延迟游戏模式']\nwarranty：12个月",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_heat",
+      "score": 1.176924557742319,
+      "rank": 10,
+      "retriever": "bm25",
+      "title": "充电宝充电时发热正常吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "ALL",
+      "content": "问题：充电宝充电时发热正常吗？\n答案：快充过程中轻微发热属于正常现象。如果出现明显烫手、异味、鼓包或无法充电，应立即停止使用并联系售后。\n标签：发热、安全",
+      "extra": {}
+    }
+  ],
+  "vector_results": [
+    {
+      "chunk_id": "faq_pb200_flight",
+      "score": 0.6621732235161492,
+      "rank": 1,
+      "retriever": "tfidf_vector",
+      "title": "PB200 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB200",
+      "content": "问题：PB200 可以带上飞机吗？\n答案：PB200 容量为 20000mAh，通常低于 100Wh，建议随身携带，不建议托运。出行前应确认航空公司关于充电宝额定能量的规定。\n标签：飞机、航空、20000mAh",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb100_flight",
+      "score": 0.6384614186435744,
+      "rank": 2,
+      "retriever": "tfidf_vector",
+      "title": "PB100 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 可以带上飞机吗？\n答案：PB100 容量为 10000mAh，额定能量低于民航常见 100Wh 限制，一般可以随身携带上飞机，但不可托运。具体以航空公司规定为准。\n标签：飞机、航空、携带",
+      "extra": {}
+    },
+    {
+      "chunk_id": "product_PB200",
+      "score": 0.15802673830729244,
+      "rank": 3,
+      "retriever": "tfidf_vector",
+      "title": "VoltGo 20000mAh 高容量充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB200",
+      "content": "商品名称：VoltGo 20000mAh 高容量充电宝\n型号：PB200\n品牌：VoltGo\n类目：power_bank\n价格：199元\nproduct_id：PB200\ncapacity：20000mAh\ninput：USB-C 5V/3A, 9V/2A, 12V/1.5A\noutput：USB-C PD 22.5W, USB-A QC 18W\nfeatures：['大容量', '多设备充电', 'LED 电量显示', '航空可携带但需随身携带']\nwarranty：18个月",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb300_plugin",
+      "score": 0.15777647497676017,
+      "rank": 4,
+      "retriever": "tfidf_vector",
+      "title": "PB300 需要自带线吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB300",
+      "content": "问题：PB300 需要自带线吗？\n答案：PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。\n标签：折叠插头、Type-C、无需线",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_pb100_fastcharge",
+      "score": 0.08321245167480024,
+      "rank": 5,
+      "retriever": "tfidf_vector",
+      "title": "PB100 支持快充吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 支持快充吗？\n答案：PB100 支持 USB-C PD 20W 快充，也支持 USB-A QC 18W 输出。使用支持 PD 协议的数据线和设备时，可以触发快充。\n标签：快充、PD、20W",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_ea100_latency",
+      "score": 0.07151506868624947,
+      "rank": 6,
+      "retriever": "tfidf_vector",
+      "title": "EA100 玩游戏延迟高吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "EA100",
+      "content": "问题：EA100 玩游戏延迟高吗？\n答案：EA100 支持低延迟游戏模式，开启后可降低音画延迟。不同手机系统和游戏环境下体验会有差异。\n标签：蓝牙耳机、游戏、延迟",
+      "extra": {}
+    },
+    {
+      "chunk_id": "policy_after_sales_000",
+      "score": 0.04671491254061342,
+      "rank": 7,
+      "retriever": "tfidf_vector",
+      "title": "after_sales",
+      "source": "data/policies/after_sales.md",
+      "doc_type": "policy",
+      "product_id": "ALL",
+      "content": "# 售后政策\n\n## 7 天无理由退货\n消费者在签收商品后 7 天内，商品保持完好、配件齐全、不影响二次销售的，可以申请 7 天无理由退货。定制商品、明显使用痕迹商品、缺失配件商品不支持无理由退货。\n\n## 质量问题退换\n签收后 15 天内出现非人为质量问题，可申请换货或维修。申请时需提供订单号、故障描述和必要照片或视频。\n\n## 保修范围\n充电宝类商品默认保修 12 个月，PB200 保修 18 个月。人为损坏、进水、私自拆修、外观严重破损不在保修范围内。\n\n## 运费说明\n质量问题产生的退换货运费由商家承担；非质量问题退货产生的运费由用户承担，具体以平台规则为准。",
+      "extra": {}
+    },
+    {
+      "chunk_id": "sop_troubleshooting_000",
+      "score": 0.03962152621103577,
+      "rank": 8,
+      "retriever": "tfidf_vector",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "# 故障处理 SOP\n\n## 充电宝无法充电\n1. 确认使用的充电线和充电器是否支持 5V/3A 或 PD 协议。\n2. 检查充电接口是否有异物或松动。\n3. 长按电源键 8 秒尝试复位。\n4. 更换另一根线和充电头测试。\n5. 如果指示灯不亮且仍无法充电，建议联系售后。\n\n## 手机无法被充电宝充电\n1. 确认手机接口是否为 Type-C 或是否使用兼容线材。\n2. 检查充电宝剩余电量是否足够。\n3. 尝试短按电源键激活输出。\n4. 如果是 PB300，请确认折叠 Type-C 插头完全插入手机接口。\n\n## 充电速度慢\n1. 确认手机是否支持 PD/QC 快充协议。\n2. 确认数据线是否支持快充。\n3. 低温或高温环境会影响充电速度。\n4. 同时给多个设备充电时，单口功率可能下降。",
+      "extra": {}
+    },
+    {
+      "chunk_id": "faq_heat",
+      "score": 0.03936689275329747,
+      "rank": 9,
+      "retriever": "tfidf_vector",
+      "title": "充电宝充电时发热正常吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "ALL",
+      "content": "问题：充电宝充电时发热正常吗？\n答案：快充过程中轻微发热属于正常现象。如果出现明显烫手、异味、鼓包或无法充电，应立即停止使用并联系售后。\n标签：发热、安全",
+      "extra": {}
+    },
+    {
+      "chunk_id": "product_EA100",
+      "score": 0.03932406443944419,
+      "rank": 10,
+      "retriever": "tfidf_vector",
+      "title": "SoundMini TWS 蓝牙耳机 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "EA100",
+      "content": "商品名称：SoundMini TWS 蓝牙耳机\n型号：EA100\n品牌：SoundMini\n类目：earbuds\n价格：169元\nproduct_id：EA100\nbattery：单次6小时，配合充电盒24小时\nfeatures：['蓝牙5.3', 'ENC 通话降噪', '低延迟游戏模式']\nwarranty：12个月",
+      "extra": {}
+    }
+  ],
+  "fused_results": [
+    {
+      "chunk_id": "faq_pb200_flight",
+      "score": 0.03278688524590164,
+      "rank": 1,
+      "retriever": "rrf",
+      "title": "PB200 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB200",
+      "content": "问题：PB200 可以带上飞机吗？\n答案：PB200 容量为 20000mAh，通常低于 100Wh，建议随身携带，不建议托运。出行前应确认航空公司关于充电宝额定能量的规定。\n标签：飞机、航空、20000mAh",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "faq_pb100_flight",
+      "score": 0.03225806451612903,
+      "rank": 2,
+      "retriever": "rrf",
+      "title": "PB100 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 可以带上飞机吗？\n答案：PB100 容量为 10000mAh，额定能量低于民航常见 100Wh 限制，一般可以随身携带上飞机，但不可托运。具体以航空公司规定为准。\n标签：飞机、航空、携带",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "faq_pb300_plugin",
+      "score": 0.03149801587301587,
+      "rank": 3,
+      "retriever": "rrf",
+      "title": "PB300 需要自带线吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB300",
+      "content": "问题：PB300 需要自带线吗？\n答案：PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。\n标签：折叠插头、Type-C、无需线",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "product_PB200",
+      "score": 0.03149801587301587,
+      "rank": 4,
+      "retriever": "rrf",
+      "title": "VoltGo 20000mAh 高容量充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB200",
+      "content": "商品名称：VoltGo 20000mAh 高容量充电宝\n型号：PB200\n品牌：VoltGo\n类目：power_bank\n价格：199元\nproduct_id：PB200\ncapacity：20000mAh\ninput：USB-C 5V/3A, 9V/2A, 12V/1.5A\noutput：USB-C PD 22.5W, USB-A QC 18W\nfeatures：['大容量', '多设备充电', 'LED 电量显示', '航空可携带但需随身携带']\nwarranty：18个月",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "faq_pb100_fastcharge",
+      "score": 0.03076923076923077,
+      "rank": 5,
+      "retriever": "rrf",
+      "title": "PB100 支持快充吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 支持快充吗？\n答案：PB100 支持 USB-C PD 20W 快充，也支持 USB-A QC 18W 输出。使用支持 PD 协议的数据线和设备时，可以触发快充。\n标签：快充、PD、20W",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "faq_ea100_latency",
+      "score": 0.030303030303030304,
+      "rank": 6,
+      "retriever": "rrf",
+      "title": "EA100 玩游戏延迟高吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "EA100",
+      "content": "问题：EA100 玩游戏延迟高吗？\n答案：EA100 支持低延迟游戏模式，开启后可降低音画延迟。不同手机系统和游戏环境下体验会有差异。\n标签：蓝牙耳机、游戏、延迟",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "policy_after_sales_000",
+      "score": 0.029850746268656716,
+      "rank": 7,
+      "retriever": "rrf",
+      "title": "after_sales",
+      "source": "data/policies/after_sales.md",
+      "doc_type": "policy",
+      "product_id": "ALL",
+      "content": "# 售后政策\n\n## 7 天无理由退货\n消费者在签收商品后 7 天内，商品保持完好、配件齐全、不影响二次销售的，可以申请 7 天无理由退货。定制商品、明显使用痕迹商品、缺失配件商品不支持无理由退货。\n\n## 质量问题退换\n签收后 15 天内出现非人为质量问题，可申请换货或维修。申请时需提供订单号、故障描述和必要照片或视频。\n\n## 保修范围\n充电宝类商品默认保修 12 个月，PB200 保修 18 个月。人为损坏、进水、私自拆修、外观严重破损不在保修范围内。\n\n## 运费说明\n质量问题产生的退换货运费由商家承担；非质量问题退货产生的运费由用户承担，具体以平台规则为准。",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "sop_troubleshooting_000",
+      "score": 0.029411764705882353,
+      "rank": 8,
+      "retriever": "rrf",
+      "title": "troubleshooting",
+      "source": "data/sop/troubleshooting.md",
+      "doc_type": "sop",
+      "product_id": "ALL",
+      "content": "# 故障处理 SOP\n\n## 充电宝无法充电\n1. 确认使用的充电线和充电器是否支持 5V/3A 或 PD 协议。\n2. 检查充电接口是否有异物或松动。\n3. 长按电源键 8 秒尝试复位。\n4. 更换另一根线和充电头测试。\n5. 如果指示灯不亮且仍无法充电，建议联系售后。\n\n## 手机无法被充电宝充电\n1. 确认手机接口是否为 Type-C 或是否使用兼容线材。\n2. 检查充电宝剩余电量是否足够。\n3. 尝试短按电源键激活输出。\n4. 如果是 PB300，请确认折叠 Type-C 插头完全插入手机接口。\n\n## 充电速度慢\n1. 确认手机是否支持 PD/QC 快充协议。\n2. 确认数据线是否支持快充。\n3. 低温或高温环境会影响充电速度。\n4. 同时给多个设备充电时，单口功率可能下降。",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "product_EA100",
+      "score": 0.02877846790890269,
+      "rank": 9,
+      "retriever": "rrf",
+      "title": "SoundMini TWS 蓝牙耳机 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "EA100",
+      "content": "商品名称：SoundMini TWS 蓝牙耳机\n型号：EA100\n品牌：SoundMini\n类目：earbuds\n价格：169元\nproduct_id：EA100\nbattery：单次6小时，配合充电盒24小时\nfeatures：['蓝牙5.3', 'ENC 通话降噪', '低延迟游戏模式']\nwarranty：12个月",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    },
+    {
+      "chunk_id": "faq_heat",
+      "score": 0.02877846790890269,
+      "rank": 10,
+      "retriever": "rrf",
+      "title": "充电宝充电时发热正常吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "ALL",
+      "content": "问题：充电宝充电时发热正常吗？\n答案：快充过程中轻微发热属于正常现象。如果出现明显烫手、异味、鼓包或无法充电，应立即停止使用并联系售后。\n标签：发热、安全",
+      "extra": {
+        "sources": [
+          "bm25",
+          "tfidf_vector"
+        ]
+      }
+    }
+  ],
+  "reranked_contexts": [
+    {
+      "chunk_id": "faq_pb200_flight",
+      "score": 0.4013114754098361,
+      "rank": 1,
+      "retriever": "local_reranker",
+      "title": "PB200 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB200",
+      "content": "问题：PB200 可以带上飞机吗？\n答案：PB200 容量为 20000mAh，通常低于 100Wh，建议随身携带，不建议托运。出行前应确认航空公司关于充电宝额定能量的规定。\n标签：飞机、航空、20000mAh",
+      "extra": {
+        "base": {
+          "chunk_id": "faq_pb200_flight",
+          "score": 0.03278688524590164,
+          "rank": 1,
+          "retriever": "rrf",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/faq.jsonl",
+          "doc_type": "faq",
+          "product_id": "PB200",
+          "content": "问题：PB200 可以带上飞机吗？\n答案：PB200 容量为 20000mAh，通常低于 100Wh，建议随身携带，不建议托运。出行前应确认航空公司关于充电宝额定能量的规定。\n标签：飞机、航空、20000mAh",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 1.0
+      }
+    },
+    {
+      "chunk_id": "faq_pb100_flight",
+      "score": 0.2834677419354839,
+      "rank": 2,
+      "retriever": "local_reranker",
+      "title": "PB100 可以带上飞机吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 可以带上飞机吗？\n答案：PB100 容量为 10000mAh，额定能量低于民航常见 100Wh 限制，一般可以随身携带上飞机，但不可托运。具体以航空公司规定为准。\n标签：飞机、航空、携带",
+      "extra": {
+        "base": {
+          "chunk_id": "faq_pb100_flight",
+          "score": 0.03225806451612903,
+          "rank": 2,
+          "retriever": "rrf",
+          "title": "PB100 可以带上飞机吗？",
+          "source": "data/faq.jsonl",
+          "doc_type": "faq",
+          "product_id": "PB100",
+          "content": "问题：PB100 可以带上飞机吗？\n答案：PB100 容量为 10000mAh，额定能量低于民航常见 100Wh 限制，一般可以随身携带上飞机，但不可托运。具体以航空公司规定为准。\n标签：飞机、航空、携带",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 0.875
+      }
+    },
+    {
+      "chunk_id": "product_PB200",
+      "score": 0.21297371031746032,
+      "rank": 3,
+      "retriever": "local_reranker",
+      "title": "VoltGo 20000mAh 高容量充电宝 商品详情",
+      "source": "data/products.json",
+      "doc_type": "product",
+      "product_id": "PB200",
+      "content": "商品名称：VoltGo 20000mAh 高容量充电宝\n型号：PB200\n品牌：VoltGo\n类目：power_bank\n价格：199元\nproduct_id：PB200\ncapacity：20000mAh\ninput：USB-C 5V/3A, 9V/2A, 12V/1.5A\noutput：USB-C PD 22.5W, USB-A QC 18W\nfeatures：['大容量', '多设备充电', 'LED 电量显示', '航空可携带但需随身携带']\nwarranty：18个月",
+      "extra": {
+        "base": {
+          "chunk_id": "product_PB200",
+          "score": 0.03149801587301587,
+          "rank": 4,
+          "retriever": "rrf",
+          "title": "VoltGo 20000mAh 高容量充电宝 商品详情",
+          "source": "data/products.json",
+          "doc_type": "product",
+          "product_id": "PB200",
+          "content": "商品名称：VoltGo 20000mAh 高容量充电宝\n型号：PB200\n品牌：VoltGo\n类目：power_bank\n价格：199元\nproduct_id：PB200\ncapacity：20000mAh\ninput：USB-C 5V/3A, 9V/2A, 12V/1.5A\noutput：USB-C PD 22.5W, USB-A QC 18W\nfeatures：['大容量', '多设备充电', 'LED 电量显示', '航空可携带但需随身携带']\nwarranty：18个月",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 0.375
+      }
+    },
+    {
+      "chunk_id": "faq_pb300_plugin",
+      "score": 0.1704737103174603,
+      "rank": 4,
+      "retriever": "local_reranker",
+      "title": "PB300 需要自带线吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB300",
+      "content": "问题：PB300 需要自带线吗？\n答案：PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。\n标签：折叠插头、Type-C、无需线",
+      "extra": {
+        "base": {
+          "chunk_id": "faq_pb300_plugin",
+          "score": 0.03149801587301587,
+          "rank": 3,
+          "retriever": "rrf",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/faq.jsonl",
+          "doc_type": "faq",
+          "product_id": "PB300",
+          "content": "问题：PB300 需要自带线吗？\n答案：PB300 自带折叠 Type-C 插头，可直接为 Type-C 手机充电，无需额外携带数据线；也可通过附赠 C-C 线给其他设备充电。\n标签：折叠插头、Type-C、无需线",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 0.5
+      }
+    },
+    {
+      "chunk_id": "faq_pb100_fastcharge",
+      "score": 0.13249999999999998,
+      "rank": 5,
+      "retriever": "local_reranker",
+      "title": "PB100 支持快充吗？",
+      "source": "data/faq.jsonl",
+      "doc_type": "faq",
+      "product_id": "PB100",
+      "content": "问题：PB100 支持快充吗？\n答案：PB100 支持 USB-C PD 20W 快充，也支持 USB-A QC 18W 输出。使用支持 PD 协议的数据线和设备时，可以触发快充。\n标签：快充、PD、20W",
+      "extra": {
+        "base": {
+          "chunk_id": "faq_pb100_fastcharge",
+          "score": 0.03076923076923077,
+          "rank": 5,
+          "retriever": "rrf",
+          "title": "PB100 支持快充吗？",
+          "source": "data/faq.jsonl",
+          "doc_type": "faq",
+          "product_id": "PB100",
+          "content": "问题：PB100 支持快充吗？\n答案：PB100 支持 USB-C PD 20W 快充，也支持 USB-A QC 18W 输出。使用支持 PD 协议的数据线和设备时，可以触发快充。\n标签：快充、PD、20W",
+          "extra": {
+            "sources": [
+              "bm25",
+              "tfidf_vector"
+            ]
+          }
+        },
+        "overlap": 0.375
+      }
+    }
+  ],
+  "result": {
+    "query": "PB200 可以带上飞机吗",
+    "intent": "product_info",
+    "route": "rag",
+    "answer": "根据知识库检索结果：问题：PB200 可以带上飞机吗？ 答案：PB200 容量为 20000mAh，通常低于 100Wh，建议随身携带，不建议托运。出行前应确认航空公司关于充电宝额定能量的规定。 标签：飞机、航空、20000mAh；问题：PB100 可以带上飞机吗？ 答案：PB100 容量为 10000mAh，额定能量低于民航常见 100Wh 限制，一般可以随身携带上飞机，但不可托运。具体以航空公司规定为准。 标签：飞机、航空、携带；商品名称：VoltGo 20000mAh 高容量充电宝 型号：PB200 品牌：VoltGo 类目：power_bank 价格：199元 product_id：PB200 capacity：20000mAh input：USB-C 5V/3A, 9V/2A, 12V/1.5A output：USB-C PD 22.5W, USB-A QC 18W features：['大容量', '多设备充电', 'LED 电量显示', '航空可携带但。回答已附引用来源，具体以商品详情页和平台售后规则为准。",
+    "sources": [
+      {
+        "chunk_id": "faq_pb200_flight",
+        "title": "PB200 可以带上飞机吗？",
+        "source": "data/faq.jsonl",
+        "doc_type": "faq",
+        "product_id": "PB200",
+        "score": 0.4013
+      },
+      {
+        "chunk_id": "faq_pb100_flight",
+        "title": "PB100 可以带上飞机吗？",
+        "source": "data/faq.jsonl",
+        "doc_type": "faq",
+        "product_id": "PB100",
+        "score": 0.2835
+      },
+      {
+        "chunk_id": "product_PB200",
+        "title": "VoltGo 20000mAh 高容量充电宝 商品详情",
+        "source": "data/products.json",
+        "doc_type": "product",
+        "product_id": "PB200",
+        "score": 0.213
+      }
+    ],
+    "trace_id": "20260610_072127_9b5495c0",
+    "latency_ms": 0.79
+  }
+}

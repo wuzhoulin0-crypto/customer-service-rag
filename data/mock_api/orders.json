@@ -1,0 +1,20 @@
+{
+  "OD100001": {
+    "status": "shipped",
+    "carrier": "顺丰",
+    "tracking_no": "SF123456789",
+    "latest": "已到达上海浦东转运中心，预计明日派送"
+  },
+  "OD100002": {
+    "status": "paid",
+    "carrier": "",
+    "tracking_no": "",
+    "latest": "订单已支付，等待仓库发货"
+  },
+  "OD100003": {
+    "status": "delivered",
+    "carrier": "京东物流",
+    "tracking_no": "JD99887766",
+    "latest": "已签收"
+  }
+}

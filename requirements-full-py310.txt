@@ -1,0 +1,13 @@
+# Optional full ML backend. Recommended: Python 3.10/3.11.
+# On Python 3.13, torch/faiss/sentence-transformers wheels may fail on some Windows setups.
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.0
+transformers>=4.41.0
+torch>=2.4.0
+rank-bm25>=0.2.2
+fastapi>=0.115.0
+uvicorn>=0.30.0
+streamlit>=1.40.0
+pydantic>=2.8.0
+pandas>=2.2.0
+pytest>=8.2.0

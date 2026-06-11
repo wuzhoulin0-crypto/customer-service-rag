@@ -1,0 +1,11 @@
+query,expected_chunk_keyword,intent
+PB100 支持 20W 快充吗,PD 20W,product_info
+PB300 需要自带线吗,折叠 Type-C,product_info
+PB200 可以带上飞机吗,航空,product_info
+退货需要满足什么条件,7 天无理由,after_sales
+PB200 保修多久,18 个月,after_sales
+充电宝充不进去电怎么办,无法充电,troubleshooting
+手机无法被 PB300 充电怎么办,折叠 Type-C,troubleshooting
+订单 OD100001 到哪里了,OD100001,logistics
+PB300 现在有货吗,PB300,inventory
+充电时发热正常吗,轻微发热,product_info
